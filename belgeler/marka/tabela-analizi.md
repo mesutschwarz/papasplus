@@ -3,23 +3,26 @@
 Referans: Mesut'un 06.12.2026'da paylaştığı güneşli gün cephe fotoğrafı (karlı gün versiyonu `sources/instagram/` içinde).
 Güneşli gün fotoğrafını `sources/tabela-mevcut.jpg` olarak da kaydedelim (<1 MB).
 
+> **Karar (06.12.2026):** Tabela pahalı, **değişmeyecek**. Logo değişebilir. Tabela referans alınır; üstüne ilaveler ve güzellikler düşünülür.
+
 ## Ne var
 - **Tabela zemini:** Dükkân boyunca antrasit yatay çıtalar (yaklaşık #2B2E33 - #3A3E44).
-- **İsim:** Sıcak beyaz, kabartma 3 boyutlu harflerle "Papas+"; tek katlı "a" kullanan geometrik bir yazı tipi (uygulama gibi, Instagram'ın kendi yazı tipine yakın).
+- **İsim:** Sıcak beyaz, kabartma 3 boyutlu harflerle "Papas+"; tek katlı "a" kullanan geometrik bir yazı tipi.
 - **Alt yazı:** "TÜRK MUTFAĞI & İÇECEKLERİ", geniş aralıklı büyük harfler, daha küçük.
 - **Altında:** Boydan boya cam vitrin; girişin solunda bir **balbal heykeli**.
 
-## Sorunlar
-1. **"+" ince, yukarıda ve kelimeden uzak;** "Papas +" diye okunuyor, tek isim gibi durmuyor.
-2. **"&" işareti tuhaf,** 8'e benziyor.
-3. **Yazı tipi sıradan;** Trakya, sanat ya da kubbe hikâyesinden hiçbir şey anlatmıyor.
-4. **Gündüz cam yansımaları iç mekânı gizliyor.** Akşam amber duvarın sokaktan görünmesi gerekir; bedava bir reklam panosu.
+## Zayıf noktalar (logo ve ilavelerle dengelenecek)
+1. **"+" ince, yukarıda ve kelimeden uzak;** "Papas +" diye okunabiliyor.
+2. **"&" işareti** 8'e benziyor.
+3. **Yazı tipi sıradan;** Trakya, sanat ya da kubbe hikâyesini anlatmıyor.
+4. **Gündüz cam yansımaları** iç mekânı gizliyor. Akşam amber duvarın sokaktan görünmesi gerekir; bedava bir reklam panosu.
 
-## Korunacaklar
-- Düzen: Üstte isim, altta alt yazı, ortalanmış, antrasit üstüne beyaz. Mesut'un korumak istediği "format" bu.
-- Kapıdaki balballar marka varlığı olarak (fotoğrafları çekilmeli, içerikte kullanılmalı).
+## Tabelaya dokunmadan yapılabilecek ilaveler
+- **Logo, tabeladaki yazının gelişmiş hâli olacak:** Aynı geometrik karakter, aynı düzen (üstte isim, altta alt yazı); dijitalde "+" ve harf aralıkları rafine edilir. Sokaktaki tabela ile dijital logo yan yana durduğunda aynı marka görünür.
+- **Cam vitrin folyosu / kapı camı:** Logo ikonu, çalışma saatleri, "Trakya Mutfağı" hikâye satırı, QR menü. Ucuz ve değiştirilebilir.
+- **Balballar:** Ayaklarına küçük bir tanıtım plakası ("Balbal: …"), fotoğraf noktası.
+- **Akşam ışığı:** Vitrinden amber duvarın görünmesi için iç ışık senaryosu; cephe fotoğrafları akşam çekilir.
+- **A-board / ayaklı pano:** Günün Çorbası, yeni ürünler (Satır Burger).
+- **Bayrak tabela / dik tabela (ileride):** Sokağın iki yönünden görünürlük için küçük, ikon odaklı.
 
-## Logoya etkisi
-Yeni logo, takılı tabelayla hâlâ uyumlu bir **evrim** olmalı ki müşteri tek bir marka görsün.
-En ucuz fiziksel iyileştirme: Tabelada yalnızca "+" (ve "&") işaretini değiştirmek.
-A / B / C yönleri için bkz. `logo-calismalari.html`.
+Logo yönleri için bkz. `logo-calismalari.html`.

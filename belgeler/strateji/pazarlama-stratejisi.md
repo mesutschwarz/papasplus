@@ -1,4 +1,7 @@
-# Pazarlama Stratejisi ve Yol Haritası (taslak v0.2)
+# Pazarlama Stratejisi ve Yol Haritası (taslak v0.3)
+
+## Rolümüz
+Biz **dijital içerik ve kimlik** üretiyoruz: logo, şablonlar, fotoğraf/video, metinler, menü, web sitesi, hesap kurulumları. Yayınlama takvimi ve reklam harcaması ayrı iş; bütçe bizim kısıtımız değil.
 
 ## Hedefler (turizm ruhsatına kadar, önümüzdeki 3-5 ay)
 1. Edirne'de **bilinirlik** (yerel halk, öğrenciler, garı kullanan yolcular).
@@ -9,8 +12,8 @@
 ## Ölçütler (öneri, ilk hafta başlangıç değerleri belirlenecek)
 | Ölçüt | Başlangıç | 90 gün hedefi |
 |---|---|---|
-| Instagram takipçisi | ? | ? |
-| Google Haritalar puanı / yorum sayısı | ? | ≥4,7 / +100 |
+| Instagram takipçisi (@papasplusedirne) | ? | ? |
+| Google Haritalar puanı / yorum sayısı | ? (profil yok) | ≥4,7 / +100 |
 | Günlük misafir (öğle / akşam) | ? | ? |
 | Reels ortalama izlenme (yerel) | — | ? |
 
@@ -20,27 +23,26 @@
 3. **Papas+'ta hayat var:** Gerçek misafirler, ilk lokmalar, tepkiler, masa oyunları/hediyeler (Dolmuş Pub tarzı).
 4. **Günlük ritüel:** Günün Çorbası (her gün fotoğraf + kısa video → seri).
 5. **Ev:** Balballar, gece amber metal duvar, kubbe, Karagöz tabloları, 1 kg'lık seramikler, panik butonu şarkısı.
+6. **(Pub dönemi) Yemekten kokteyle:** Tarhana, Çiğ Köfte, İsli Cacık, Kabak Kemane kokteylleri.
 
 ## Yol haritası
 ### 0. faz — Temel (1-2. hafta)
-- İlk toplantı özeti, marka özeti, görevler (bu repo) ✅
-- Instagram denetimi ✅
-- Logo yönü ve karar → vektörel logo, renk paleti, yazı tipleri.
-- Instagram + Google İşletme Profili denetimi; ölçütlerin başlangıç değerleri.
-- Ata + Şef Gökhan'dan menü bilgilerini toplamak (katalog).
+- İlk toplantı özeti, marka özeti, görevler, Instagram denetimi ✅
+- Menü kataloğu: QR menü + toplantı karşılaştırması ✅ → çelişkilerin Ata ile çözümü.
+- Logo kararı → vektörel logo, renk paleti, yazı tipleri.
+- **Hesap kurulumları:** Google İşletme Profili, alan adı, GitHub Pages, diğer sosyal medya (TikTok, Facebook sayfası, YouTube Shorts değerlendirilecek); her yerde aynı kullanıcı adı (`papasplusedirne`).
 
 ### 1. faz — Gerçeği göster (2-6. hafta)
-- Her yemeğin ve içeceğin gerçek fotoğrafı/videosu → Instagram profilinin yenilenmesi; yapay zekâ kokan fotoğrafların silinmesi.
-- Google İşletme Profili: fotoğraflar, menü, saatler, özellikler, yorumlara cevap.
-- **Web sitesi v1** (tek sayfa: hikâye, menü, konum, saatler, rezervasyon/WhatsApp; TR/EN/BG/EL).
-- **Menünün yeniden tasarımı:** Basılı + QR, 4 dil, gramaj, yan ürünler, alerjenler, vejetaryen işaretleri.
-- Öne çıkan ürünler için Edirne çevresinde küçük reklamlar (200-300 TL): ördekli mantı, tarhanalı ciğer.
-- Öğrencilere yönelik Satır Burger lansman içerikleri.
+- Her yemeğin ve içeceğin gerçek fotoğrafı/videosu → Instagram profilinin yenilenmesi; yapay zekâ kokan fotoğrafların kaldırılması.
+- Google İşletme Profili: fotoğraflar, menü, saatler (10:00-22:00, Pazar 12:00-22:00), özellikler.
+- **Web sitesi v1** (GitHub Pages, tek sayfa: hikâye, menü, konum, saatler, rezervasyon; önce TR, sonra EN/BG/EL).
+- **Menünün yeniden tasarımı:** Basılı + QR (web sitesindeki menü QR'ın yeni hedefi olabilir), gramaj, yan ürünler, alerjenler, vejetaryen işaretleri.
+- Vitrin/kapı camı uygulamaları (tabela değişmeden).
+- Satır Burger lansman içerikleri (öğrenci odaklı).
 
 ### 2. faz — Hikâyeler ve insanlar (6-12. hafta)
 - **Pilot hikâye filmi** (≤60 sn): İpsala Mantısı. Sonra Tarhanalı Ciğer, Kabak Kemane.
-- İnsan odaklı içerik serisi; takip et-indirim kazan kampanyası; üniversitelere yönelik çalışmalar.
-- Film üzerine kurulu daha büyük ücretli kampanya.
+- İnsan odaklı içerik serisi; takip et-indirim kazan kampanyası; üniversitelere yönelik içerikler.
 - Şef Gökhan'ın görünürlüğü (profil, basın).
 - Mekân fotoğraf taraması → web sitesinde 3 boyutlu sanal tur.
 

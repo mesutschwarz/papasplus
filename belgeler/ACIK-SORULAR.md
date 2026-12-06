@@ -2,29 +2,42 @@
 
 Cevabı sorunun altına yazın ya da sohbette iletin. ✅ = cevaplandı.
 
+## Cevaplananlar (06.12.2026, Mesut)
+- ✅ **İsim:** Papas+ = Papas (Ender'in Edirne'deki pub'ı) *artı* mutfak; Ender ile Ata'nın ortak işletmesi. Papas'a öykünmeyecek, bağımsız kimlik.
+- ✅ **Sokak:** Açelya Sokak.
+- ✅ **İçecek adları:** Halikarnas (kokteylin adı), Çatal Karam (hem şiirin hem içeceğin adı).
+- ✅ **Salata:** Kar Taneli Çoban Salata.
+- ✅ **Köfte:** 2 × 90 g = 180 g.
+- ✅ **Menü:** `sources/menu.html` masalardaki QR'lara bağlı, yayındaki güncel menü. `mevcut-menu.png` Ata'nın yapay zekâ görseli; daha büyüğü yok.
+- ✅ **Çalışma saatleri:** Her gün 10:00-22:00, Pazar 12:00-22:00.
+- ✅ **Hesaplar:** Sadece Instagram var: https://www.instagram.com/papasplusedirne/ (@papasplusedirne). Alan adı, diğer sosyal medya hesapları ve Google İşletme Profili sıfırdan açılacak.
+- ✅ **Fotoğraf/video arşivi:** Acele yok; Mesut hazır olunca verecek.
+- ✅ **Bütçe:** Konu değil. Biz dijital içerik üretiyoruz; yayınlama/reklam ayrı iş.
+- ✅ **Tabela:** Pahalı, değişmeyecek. Logo değişebilir; tabela referans alınır, üstüne ilave ve güzellikler düşünülür.
+- ✅ **Web sitesi:** GitHub Pages'tan yayın + alan adı yönlendirmesi.
+- ✅ **Görseller:** Mesut yüklemeleri 1 MB'ın altında tutacak.
+
 ## Ata'ya
-1. ✅ **İsmin hikâyesi:** Papas+ = Papas (Ender'in Edirne'deki pub'ı) *artı* mutfak; Ender ile Ata'nın ortak işletmesi. *(Mesut, 06.12.2026)*
-   - ✅ Papas+ görsel olarak Papas'a öykünmek zorunda **değil** (Papas'ın oturmuş bir kimliği yok). *(Mesut, 06.12.2026)*
-2. **Yazım kontrolü:** Şefin tam adı (Gökhan Çekver?), otelin adı (Plaza?), sokağın adı (Açay?), içecek adları (Halikarnas? Çatal Kara?). ✅ Salata = "Kar Taneli Çoban Salata".
-3. **Köfte porsiyonu:** 2 × 90 g mı (toplantı), 2 × 80 g mı (eski menü)?
-4. **Güncel menü ve fiyatlar:** `sources/mevcut-menu.png` güncel yemek menüsü mü? Kaynak dosyası (AI/PSD/Canva linki) ya da yüksek çözünürlüklü PDF'i eklenebilir mi?
-5. **Çalışma gün ve saatleri:** Pazar günleri açık (Instagram paylaşımı). Saatlerin tamamı? Rezervasyon kanalı: 0507 057 50 79 telefonu; WhatsApp da var mı?
-6. **Hesaplar:** Instagram kullanıcı adı, Google İşletme Profili erişimi (Mesut yönetici olarak eklenmeli), alınmış bir alan adı var mı?
-7. **Gönderdiğin 58-60 fotoğraf/video:** `sources/media/` klasörüne konabilir mi (mümkünse her dosya <1 MB)?
-8. **İpsala Kadın Kooperatifi:** Onları çekebilir ve adlarını açıkça kullanabilir miyiz? İrtibat kişisi kim?
-9. **Bütçe:** Aylık pazarlama/reklam bütçesi? Ayrı kart hazır mı?
-10. **Kamera karşısına kim geçer?** Sen, Gökhan, Ender ve barmen çekim konusunda rahat mısınız? Misafir izni nasıl alınacak?
-11. **Rakipler:** Edirne'de takip ettiğiniz ya da farklılaşmak istediğiniz yerler?
-12. **En yoğun / en sakin** saatler? Günlük ortalama misafir sayısı?
-13. **Cephe:** Tabeladaki "+" (ya da tabelanın tamamı) ileride değiştirilebilir mi, yoksa logo mevcut tabelaya birebir uymak zorunda mı?
-14. **Alt yazı:** Tek bir tane seçilmeli. "Türk Mutfağı & İçecekleri" (tabelada) mı, "Trakya Mutfağı" (Instagram'da) mı?
-15. **Konum ifadesi:** "Edirne Tren Garı Karşısı" mı, "Tren İstasyonu Karşısı" mı? Google ve web için açık adres?
-16. **Vitray kubbenin gerçek fotoğrafları:** Karşıdan, ışıkları yanarken, akşam çekilmiş; ayrıca camın desenine yakın çekimler. Vitraylı bir logo kararı için şart.
+1. **QR menü ile toplantı çelişiyor.** QR menüde olan ama Ata'nın "çıkardık" dediği ürünler: Füme Dil Carpaccio, Ballı Börek, Türk İşi Nachos. QR menüde olmayanlar: Günün Çorbası, klasik Edirne Tava Ciğeri, alkolsüz Halikarnas / Çatal Karam / Kabak Kemane. Hangisi doğru? (Ayrıntılar: `belgeler/menu/menu-katalogu.md`, ⚠️ işaretli satırlar.)
+2. **Ad farkları:** Cacık mı Yeşil Cacık mı? Trakya Piyazı mı Üç Renkli Piyaz mı? Çoban Salata mı Kar Taneli Çoban Salata mı? Yanık Peynir Helvası ile "irmik helvası" aynı ürün mü?
+3. **Mantı:** QR menüdeki "Klasik" seçenek = Ördekli mi?
+4. **Tarhanalı Ciğer'in sosu:** Acı mayonez mi (QR), beyaz sos mu (toplantı)?
+5. **Alkollü kokteyller QR menüde yayında** ama alkol ruhsatı yok. Bilerek mi duruyor? Turizm ruhsatı denetiminde ya da bir şikâyette sorun çıkarabilir; şimdilik QR'dan gizlemek ya da "yakında" diye işaretlemek düşünülebilir.
+6. **Fiyatlar:** QR menüde fiyat yok. Güncel fiyat listesi?
+7. **Şefin tam adı** (Gökhan Çekver?) ve çalıştığı otelin adı (Plaza?).
+8. **Açık adres:** Açelya Sokak, kapı no, mahalle, posta kodu (Google ve web için).
+9. **Konum ifadesi:** "Edirne Tren Garı Karşısı" mı, "Tren İstasyonu Karşısı" mı?
+10. **Alt yazı:** Tabelada "Türk Mutfağı & İçecekleri" var; Instagram'da "Trakya Mutfağı" da kullanıldı. Tabela değişmeyeceğine göre ana alt yazı tabeladaki kalsın mı, "Trakya Mutfağı" sadece slogan/hikâye tarafında mı kullanılsın? (Önerim bu.)
+11. **WhatsApp:** 0507 057 50 79 WhatsApp'ta da rezervasyon alıyor mu?
+12. **İpsala Kadın Kooperatifi:** Çekim izni ve adlarını açıkça kullanma izni? İrtibat kişisi?
+13. **Kamera karşısına kim geçer?** Ata, Gökhan, Ender, barmen? Misafir izni nasıl alınacak?
+14. **Rakipler:** Edirne'de takip ettiğiniz ya da farklılaşmak istediğiniz yerler?
+15. **Yoğunluk:** En yoğun / en sakin saatler, günlük ortalama misafir?
+16. **Vitray kubbenin gerçek fotoğrafları:** Karşıdan, ışıkları yanarken, akşam; ayrıca cam desenine yakın çekimler.
 
 ## Mesut'a
-1. ✅ Görseller: Mesut yüklemeleri 1 MB'ın altında tutacak (06.12.2026). Tabela fotoğrafı ve 11 Instagram görseli alındı.
-2. Hangi ücretli yapay zekâ video/görsel araçlarını kullanacağız (Veo, Kling, Runway, Sora, Midjourney…)? Bütçe?
-3. Web sitesi altyapısı: Bu repoda statik site + GitHub Pages / Netlify + özel alan adı? (Önerim bu.)
-4. Instagram'a günlük paylaşımı kim yapacak: Ata mı, biz mi?
-5. Logo: Hangi yön (A / B / C) ya da hangi karışım? Bkz. `belgeler/marka/logo-calismalari.html`. B (vitray), kubbenin gerçek fotoğrafları gelene kadar beklemede.
-6. Yemek/tabak fotoğrafları: Rötuşlandıktan sonra `sources/media/yemek/` klasörüne konabilir. Kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?
+1. Pilot film için hangi yapay zekâ video/görsel araçlarını kullanacağız (Veo, Kling, Runway, Sora, Midjourney…)?
+2. Instagram'a günlük paylaşımı kim yapacak: Ata mı, biz mi?
+3. Logo yönü: A / B / C ya da karışım? Tabela değişmeyeceği için önerim **A (Rafine Tabela)** tabanı; B (vitray) gerçek kubbe fotoğrafına kadar beklemede.
+4. Alan adı önerileri: `papasplus.com.tr`, `papasplusedirne.com`, `papasplus.com` (müsaitlik kontrol edilecek). Tercihin?
+5. Yemek fotoğrafları için kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?

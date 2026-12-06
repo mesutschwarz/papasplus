@@ -1,8 +1,15 @@
-# Marka Özeti — Papas+ (taslak v0.3)
+# Marka Özeti — Papas+ (taslak v0.4)
 
-## İsim
-**Papas+** = "Papas Plus". **Papas**, Edirne'de Ender'in işlettiği bir pub/bar. Papas+, Ender ile Ata Taşkan'ın ortak işletmesi: Papas ruhu *artı* bir mutfak.
-**Karar (06.12.2026):** Papas+ görsel olarak Papas'a öykünmek zorunda değil; Papas'ın oturmuş bir kurumsal kimliği yok. Papas+ bağımsız bir kimlikle kurulacak.
+## Temel bilgiler
+| | |
+|---|---|
+| **İsim** | Papas+ ("Papas Plus"). Papas, Edirne'de Ender'in işlettiği pub/bar; Papas+, Ender ile Ata Taşkan'ın ortak işletmesi. Papas'a öykünmez, **bağımsız kimlik**. |
+| **Adres** | Açelya Sokak, Edirne merkez; yeni hızlı tren garının karşısı (kapı no teyit bekliyor) |
+| **Çalışma saatleri** | Her gün 10:00-22:00 · Pazar 12:00-22:00 |
+| **Rezervasyon** | 0507 057 50 79 |
+| **Instagram** | [@papasplusedirne](https://www.instagram.com/papasplusedirne/) |
+| **Web / Google / diğer hesaplar** | Henüz yok; açılacak. Web sitesi GitHub Pages + alan adı yönlendirmesi. |
+| **Tabela** | Değişmeyecek; kimliğin sabit referansı. |
 
 ## Tek cümlede
 Edirne'de, sadece anneanne evinde yenen Trakya yemeklerinin çağdaş bir ruhla buluştuğu mutfak.
@@ -10,14 +17,14 @@ Edirne'de, sadece anneanne evinde yenen Trakya yemeklerinin çağdaş bir ruhla 
 ## Slogan adayları
 - **"Yöresel olmadan evrensel olunmaz."** Ata'nın kendi sözü; en güçlü aday.
 - "Ya anneannende ya da Papas+'ta."
-- "Trakya'nın sofrası, Papas+'ın dokunuşu." (Instagram'da kullanılan "Trakya mutfağı, PAPAS+ dokunuşuyla." ifadesine yakın)
+- "Trakya'nın sofrası, Papas+'ın dokunuşu."
 
 ## Konumlandırma
 | | |
 |---|---|
 | **Ne** | Özgün dokunuşlu yöresel Trakya mutfağı (tarhanalı ciğer, İpsala mantısı) + ev yapımı içecekler; ileride Türk işi pub. |
 | **Kime** | Ana kitle: Edirne'de 30 yaş üstü çalışanlar ve aileler. Büyüme: üniversite öğrencileri (Satır Burger), gardan gelen yolcular, gurbetçiler, Bulgar ve Yunan ziyaretçiler. |
-| **Neden biz** | Trakya evleri dışında bulunmayan yemekler; yerel üreticiler (İpsalalı kadınlar); tanınan bir şef; galeri gibi bir mekân (150.000 dolarlık vitray kubbe, balballar, amber metal duvar, Karagöz tabloları, el yapımı seramikler); makul fiyatlar. |
+| **Neden biz** | Trakya evleri dışında bulunmayan yemekler; yerel üreticiler (İpsalalı kadınlar); tanınan bir şef; galeri gibi bir mekân (150.000 dolarlık vitray kubbe, balballar, amber metal duvar, Karagöz tabloları, el yapımı seramikler); makul fiyatlar; yemek adlarını kokteyle çeviren yaratıcı bar (Tarhana, Çiğ Köfte, İsli Cacık…). |
 | **Kanıt** | Şef Gökhan, kooperatiften tedarik, "ilk tarhanalı ciğer", sanat eserleri, (ileride) turizm ruhsatı. |
 
 ## Kişilik
@@ -30,11 +37,11 @@ Sıcak · Trakya ile gururlu · esprili (şarkı çalan panik butonu!) · zanaat
 
 ## Görsel kimlik
 - Kubbeli erken dönem logo denemesi geçersiz.
-- Yeni logo, **takılı tabelanın formatını** (üstte isim, altta alt yazı, antrasit üstüne beyaz) izleyecek ama daha rafine olacak. Analiz: `tabela-analizi.md`. Yönler: `logo-calismalari.html` (A Rafine Tabela / B Vitray Artı / C Damga Artı).
-- Vitray fikri açık ama **yalnızca kubbenin gerçek fotoğrafı üzerinden** karara bağlanacak.
+- **Tabela değişmeyeceği için** yeni logo, tabeladaki yazının rafine edilmiş dijital hâli olacak (üstte isim, altta alt yazı, antrasit üstüne beyaz). Analiz: `tabela-analizi.md`. Yönler: `logo-calismalari.html`.
+- Vitray fikri açık ama **yalnızca kubbenin gerçek fotoğrafı üzerinden** karara bağlanacak (ikon / ikincil öğe olarak).
 - **Taslak renk paleti:** Antrasit #2B2E33 · Sıcak Beyaz #F5F0E6 · Amber #E8A33D · Dut Kırmızısı #8E2C3A · Vitray Turkuazı #1F6F78 · Vitray Kobaltı #2F4B8F.
 - **Atmosfer:** Gece amber ışıltısı, vitray renkleri, seramik dokusu, Türk damga motifleri.
-- **Çıktılar:** Vektörel logo (ana, yatay, ikon), renk paleti, yazı tipleri, Instagram şablonları, menü sistemi, tabela kuralları.
+- **Çıktılar:** Vektörel logo (ana, yatay, ikon), renk paleti, yazı tipleri, Instagram şablonları, menü sistemi, vitrin/kapı uygulamaları.
 
 ## Asla
 - Boş mekân görüntüsü.
