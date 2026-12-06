@@ -1,19 +1,19 @@
-# Pazarlama Stratejisi ve Yol Haritası (taslak v0.3)
+# Pazarlama Stratejisi ve Yol Haritası (taslak v0.4)
 
 ## Rolümüz
-Biz **dijital içerik ve kimlik** üretiyoruz: logo, şablonlar, fotoğraf/video, metinler, menü, web sitesi, hesap kurulumları. Yayınlama takvimi ve reklam harcaması ayrı iş; bütçe bizim kısıtımız değil.
+Biz **dijital içerik ve kimlik** üretiyoruz: logo, şablonlar, fotoğraf/video, metinler, menü, web sitesi, hesap kurulumları ve turizm belgesinin pazarlama/dijital kalemleri. Yayınlama takvimi ve reklam harcaması ayrı iş.
 
-## Hedefler (turizm ruhsatına kadar, önümüzdeki 3-5 ay)
+## Hedefler (turizm belgesine kadar, önümüzdeki 3-5 ay)
 1. Edirne'de **bilinirlik** (yerel halk, öğrenciler, garı kullanan yolcular).
 2. **Misafir trafiği ve yorumlar:** Göz önünde, dolu ve sevilen bir mekân.
-3. **Turizm ruhsatı puanları:** Puan getiren tüm dijital çıktıları üretmek.
+3. **Turizm belgesi:** Bize düşen tüm kalemleri üretmek, gerisinde yönlendirmek (`turizm-belgesi.md`).
 4. Alkol ruhsatı sonrası **pub olarak yeniden açılışın** temelini atmak.
 
-## Ölçütler (öneri, ilk hafta başlangıç değerleri belirlenecek)
+## Ölçütler (öneri, başlangıç değerleri belirlenecek)
 | Ölçüt | Başlangıç | 90 gün hedefi |
 |---|---|---|
 | Instagram takipçisi (@papasplusedirne) | ? | ? |
-| Google Haritalar puanı / yorum sayısı | ? (profil yok) | ≥4,7 / +100 |
+| Google Haritalar puanı / yorum sayısı | ? | ≥4,7 / +100 |
 | Günlük misafir (öğle / akşam) | ? | ? |
 | Reels ortalama izlenme (yerel) | — | ? |
 
@@ -27,18 +27,18 @@ Biz **dijital içerik ve kimlik** üretiyoruz: logo, şablonlar, fotoğraf/video
 
 ## Yol haritası
 ### 0. faz — Temel (1-2. hafta)
-- İlk toplantı özeti, marka özeti, görevler, Instagram denetimi ✅
-- Menü kataloğu: QR menü + toplantı karşılaştırması ✅ → çelişkilerin Ata ile çözümü.
 - Logo kararı → vektörel logo, renk paleti, yazı tipleri.
-- **Hesap kurulumları:** Google İşletme Profili, alan adı, GitHub Pages, diğer sosyal medya (TikTok, Facebook sayfası, YouTube Shorts değerlendirilecek); her yerde aynı kullanıcı adı (`papasplusedirne`).
+- Menü kataloğunun tamamlanması (Ata + Şef Gökhan).
+- **Hesap kurulumları:** Google İşletme Profili (mevcut kaydı sahiplenerek), alan adı, GitHub Pages, diğer sosyal medya; her yerde `papasplusedirne`.
 
 ### 1. faz — Gerçeği göster (2-6. hafta)
-- Her yemeğin ve içeceğin gerçek fotoğrafı/videosu → Instagram profilinin yenilenmesi; yapay zekâ kokan fotoğrafların kaldırılması.
+- Her yemeğin ve içeceğin gerçek fotoğrafı/videosu → Instagram profilinin yenilenmesi; yapay zekâ kokan paylaşımların kaldırılması.
 - Google İşletme Profili: fotoğraflar, menü, saatler (10:00-22:00, Pazar 12:00-22:00), özellikler.
-- **Web sitesi v1** (GitHub Pages, tek sayfa: hikâye, menü, konum, saatler, rezervasyon; önce TR, sonra EN/BG/EL).
-- **Menünün yeniden tasarımı:** Basılı + QR (web sitesindeki menü QR'ın yeni hedefi olabilir), gramaj, yan ürünler, alerjenler, vejetaryen işaretleri.
+- **Web sitesi v1** (GitHub Pages: hikâye, menü, konum, saatler, rezervasyon; önce TR, sonra EN/BG/EL).
+- **Yeni menü:** Basılı + QR, 4 dil, gramaj, alerjenler, vejetaryen işaretleri. QR, web sitesindeki menüye bağlanır.
 - Vitrin/kapı camı uygulamaları (tabela değişmeden).
 - Satır Burger lansman içerikleri (öğrenci odaklı).
+- Turizm belgesi için dijital kalemler.
 
 ### 2. faz — Hikâyeler ve insanlar (6-12. hafta)
 - **Pilot hikâye filmi** (≤60 sn): İpsala Mantısı. Sonra Tarhanalı Ciğer, Kabak Kemane.
@@ -46,11 +46,10 @@ Biz **dijital içerik ve kimlik** üretiyoruz: logo, şablonlar, fotoğraf/video
 - Şef Gökhan'ın görünürlüğü (profil, basın).
 - Mekân fotoğraf taraması → web sitesinde 3 boyutlu sanal tur.
 
-### 3. faz — Ruhsatlar
-- Turizm ruhsatı destek paketi.
-- Alkol ruhsatı → Türk işi pub olarak yeniden açılış (kokteyl programı, ön teras).
+### 3. faz — Alkol ruhsatı sonrası
+- Türk işi pub olarak yeniden açılış: kokteyl programı, ön teras, alkollü menü.
 
 ## Pilot film — öneri
-İlk film **İpsala Mantısı** olsun. Duygusu en güçlü olan bu (kadın kooperatifi, anneanne hatırası, yerel gurur) ve üç çeşidi sayesinde farklı kurgulanabilir. İkinci film **Tarhanalı Ciğer** ("ilk biz yaptık" iddiası; süreç çok görsel: biber → tarhana → ciğer).
+İlk film **İpsala Mantısı**: Duygusu en güçlü olan bu (kadın kooperatifi, anneanne hatırası, yerel gurur) ve üç çeşidi sayesinde farklı kurgulanabilir. İkinci film **Tarhanalı Ciğer** ("ilk biz yaptık" iddiası; biber → tarhana → ciğer süreci çok görsel).
 
 Ata'dan gerekenler: Kooperatiften izin ve gerçek elleri/mutfağı çekmek için bir ziyaret; mutfakta pişirme ve tabaklama görüntüleri; gerçek bir misafirin ilk lokması.
