@@ -64,7 +64,7 @@ Not: Basılı menüde sıcak içecek (çay, Türk kahvesi) yok. ❓
 ## Basılı menüden notlar
 - Başlık: "TÜRK MUTFAĞI VE İÇECEKLERİ" (tabelada "&").
 - Alt satır: "Geleneksel lezzetler, Papas dokunuşuyla." / "Fiyatlar Türk lirasıdır. Alerjen bilgisi için ekibimize danışabilirsiniz."
-- Yeni menüde alerjenler doruğudan menüde gösterilecek (turizm ruhsatı puanı).
+- Yeni menüde alerjenler doğrudan menüde gösterilecek (turizm ruhsatı puanı).
 
 ## Menüden çıkarılanlar (Ata)
 Füme Dil Carpaccio, Ballı Börek, Türk İşi Nachos (kıymalı harca bandırılan sigara böreği).
