@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Papas+ — Logo Çalışmaları v0.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Jost:wght@500;600&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --anthracite:#2B2E33; --slat:#3A3E44; --warm:#F5F0E6;
+    --amber:#E8A33D; --mulberry:#8E2C3A; --teal:#1F6F78; --cobalt:#2F4B8F;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;background:#EDE8DE;color:#222}
+  header{padding:40px 48px 8px}
+  h1{margin:0 0 6px;font-size:28px}
+  header p{margin:4px 0;max-width:900px;line-height:1.5}
+  section{padding:24px 48px 40px;border-top:1px solid #d6cfc1}
+  h2{margin:0 0 4px;font-size:22px}
+  .why{margin:0 0 18px;max-width:900px;line-height:1.5;color:#444}
+  .row{display:flex;flex-wrap:wrap;gap:20px;align-items:stretch}
+  .sign{flex:1 1 560px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;
+        background:repeating-linear-gradient(180deg,var(--slat) 0 14px,#24272b 14px 18px);border-radius:6px;padding:28px;color:var(--warm)}
+  .light{flex:1 1 360px;min-height:230px;display:flex;flex-direction:column;align-items:center;justify-content:center;background:var(--warm);border-radius:6px;padding:28px;color:var(--anthracite)}
+  .avatar{flex:0 0 230px;display:flex;align-items:center;justify-content:center;background:#fff;border-radius:6px;padding:16px}
+  .circle{width:170px;height:170px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--anthracite)}
+  .label{font-size:12px;color:#666;margin-top:6px;text-align:center}
+  .desc{letter-spacing:.32em;text-transform:uppercase;margin-top:14px;font-size:15px;white-space:nowrap}
+  .word{display:flex;align-items:center;line-height:1}
+  .plus{display:inline-block}
+  .A .name{font-family:Outfit;font-weight:600;font-size:96px;letter-spacing:-.02em}
+  .A .desc{font-family:Outfit;font-weight:500}
+  .A .plus{width:.5em;height:.5em;margin-left:.06em;transform:translateY(-.05em)}
+  .B .name{font-family:Fraunces;font-weight:600;font-size:96px;letter-spacing:-.01em}
+  .B .desc{font-family:Fraunces;font-weight:500;letter-spacing:.24em}
+  .B .plus{width:.56em;height:.56em;margin-left:.08em;transform:translateY(-.06em)}
+  .C .name{font-family:Jost;font-weight:600;font-size:84px;letter-spacing:.14em}
+  .C .desc{font-family:Jost;font-weight:500;letter-spacing:.4em}
+  .C .plus{width:.62em;height:.62em;margin-left:.02em}
+  table{border-collapse:collapse;margin-top:8px}
+  td{padding:8px 14px 8px 0;vertical-align:middle}
+  .sw{width:56px;height:56px;border-radius:6px;border:1px solid #0001}
+  ul{line-height:1.6}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- A: dolu artı, kalınlığı harf gövdeleriyle aynı -->
+    <symbol id="plusA" viewBox="0 0 100 100">
+      <rect x="39" y="6" width="22" height="88" rx="4" fill="currentColor"/>
+      <rect x="6" y="39" width="88" height="22" rx="4" fill="currentColor"/>
+    </symbol>
+    <symbol id="plusAamber" viewBox="0 0 100 100">
+      <rect x="39" y="6" width="22" height="88" rx="4" fill="#E8A33D"/>
+      <rect x="6" y="39" width="88" height="22" rx="4" fill="#E8A33D"/>
+    </symbol>
+    <!-- B: vitray artı, dört kurşunlu cam yaprak (2x2 m kubbeye gönderme) -->
+    <symbol id="plusB" viewBox="0 0 100 100">
+      <g stroke="#1b1d20" stroke-width="3" stroke-linejoin="round">
+        <path d="M50 4 C62 18 62 34 50 44 C38 34 38 18 50 4Z" fill="#E8A33D"/>
+        <path d="M96 50 C82 62 66 62 56 50 C66 38 82 38 96 50Z" fill="#1F6F78"/>
+        <path d="M50 96 C38 82 38 66 50 56 C62 66 62 82 50 96Z" fill="#8E2C3A"/>
+        <path d="M4 50 C18 38 34 38 44 50 C34 62 18 62 4 50Z" fill="#2F4B8F"/>
+        <circle cx="50" cy="50" r="6" fill="#F5F0E6"/>
+      </g>
+    </symbol>
+    <!-- C: damga tarzı artı, ok uçlu kollar + baklava merkez -->
+    <symbol id="plusC" viewBox="0 0 100 100">
+      <g fill="currentColor">
+        <rect x="44" y="18" width="12" height="64"/>
+        <rect x="18" y="44" width="64" height="12"/>
+        <path d="M50 2 L64 18 L56 18 L50 11 L44 18 L36 18Z"/>
+        <path d="M50 98 L36 82 L44 82 L50 89 L56 82 L64 82Z"/>
+        <path d="M2 50 L18 36 L18 44 L11 50 L18 56 L18 64Z"/>
+        <path d="M98 50 L82 64 L82 56 L89 50 L82 44 L82 36Z"/>
+        <rect x="42" y="42" width="16" height="16" transform="rotate(45 50 50)"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header>
+  <h1>Papas+ — Logo Çalışmaları v0.1</h1>
+  <p><b>Brif:</b> Takılı tabelanın formatını koru (üstte <i>Papas+</i>, altta <i>TÜRK MUTFAĞI &amp; İÇECEKLERİ</i>;
+  antrasit çıtalar üzerinde sıcak beyaz). Tabela cephede kalacağı için yeni logo, tabelanın altında durana hâlâ "aynı yer" gibi görünmeli.</p>
+  <p><b>Mevcut tabeladaki sorunlar:</b> Uygulama gibi sıradan geometrik yazı tipi ("Instagram'a benziyor"); <b>+</b> ince, fazla yukarıda ve
+  kelimeden uzak ("Papas +" diye okunuyor); zayıf "&amp;" işareti; hikâyeyle (Trakya, vitray kubbe, balballar, amber duvar) hiçbir bağ yok.</p>
+  <p><b>Not:</b> Yazı tipleri Google Fonts'tan yüklenir; dosyayı internete bağlı bir tarayıcıda aç. Bunlar nihai çizim değil, yön önerileri.
+  Seçilen yön vektör olarak çizilecek.<br><b>Vitray (B):</b> Kubbenin gerçek fotoğrafı gelene kadar beklemede.</p>
+</header>
+
+<section class="A">
+  <h2>A — "Rafine Tabela"</h2>
+  <p class="why">Bugünkü tabeladan en küçük adım. Daha sıcak bir geometrik yazı tipi (Outfit), daha sıkı harf aralığı ve harf gövdeleri kadar kalın,
+  küçük harf hizasında oturup kelimeye bağlanan bir <b>+</b>. İsteğe bağlı olarak metal duvardaki 50 metrelik amber ışıktan gelen amber renkli +.
+  Cephede yalnızca "+" değişir ya da hiçbir şey değişmez.</p>
+  <div class="row">
+    <div class="sign">
+      <div class="word name">Papas<svg class="plus"><use href="#plusAamber"/></svg></div>
+      <div class="desc">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="light">
+      <div class="word name" style="font-size:72px">Papas<svg class="plus" style="color:#2B2E33"><use href="#plusA"/></svg></div>
+      <div class="desc" style="font-size:12px">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="avatar"><div><div class="circle"><span style="font-family:Outfit;font-weight:600;font-size:64px;color:#F5F0E6;display:flex;align-items:center">P<svg style="width:34px;height:34px;margin-left:3px"><use href="#plusAamber"/></svg></span></div><div class="label">Instagram profil fotoğrafı</div></div></div>
+  </div>
+</section>
+
+<section class="B">
+  <h2>B — "Vitray Artı"</h2>
+  <p class="why">Gastronomi mekânına yakışan sıcak, el işi hissi veren tırnaklı bir yazı tipi (Fraunces) ve kubbenin renklerinde (amber, Trakya dut
+  kırmızısı, turkuaz, kobalt) dört kurşunlu cam yapraktan oluşan bir <b>+</b>. Kubbe hikâyesini tek bakışta anlatır ve tek başına ikon olarak
+  çalışır: profil fotoğrafı, favicon, seramik tabaklarda damga, menü köşeleri. Mevcut tabeladan en uzak olanı ama düzeni aynı.
+  <b>Renkler ve desen, kubbenin gerçek fotoğrafına göre yeniden çizilecek.</b></p>
+  <div class="row">
+    <div class="sign">
+      <div class="word name">Papas<svg class="plus"><use href="#plusB"/></svg></div>
+      <div class="desc">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="light">
+      <div class="word name" style="font-size:72px">Papas<svg class="plus"><use href="#plusB"/></svg></div>
+      <div class="desc" style="font-size:12px">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="avatar"><div><div class="circle"><svg style="width:110px;height:110px"><use href="#plusB"/></svg></div><div class="label">Instagram profil fotoğrafı</div></div></div>
+  </div>
+</section>
+
+<section class="C">
+  <h2>C — "Damga Artı"</h2>
+  <p class="why">Aralıklı büyük harfler (Jost) ve eski bir Türk damgası gibi çizilmiş, ok uçlu kolları ve baklava biçimli merkezi olan bir <b>+</b>.
+  Metal duvardaki şaman sembollerini ve kapıdaki balbalları yankılar. Tek renk; metalden kesmesi ya da neon yapması kolay, ilerideki pub
+  havasına hazır. Üçü içinde bar havası en güçlü olan bu.</p>
+  <div class="row">
+    <div class="sign">
+      <div class="word name">PAPAS<svg class="plus" style="color:#E8A33D"><use href="#plusC"/></svg></div>
+      <div class="desc">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="light">
+      <div class="word name" style="font-size:62px">PAPAS<svg class="plus" style="color:#8E2C3A"><use href="#plusC"/></svg></div>
+      <div class="desc" style="font-size:12px">Türk Mutfağı &amp; İçecekleri</div>
+    </div>
+    <div class="avatar"><div><div class="circle"><svg style="width:110px;height:110px;color:#E8A33D"><use href="#plusC"/></svg></div><div class="label">Instagram profil fotoğrafı</div></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>Taslak renk paleti (tüm yönler için ortak)</h2>
+  <table>
+    <tr><td><div class="sw" style="background:#2B2E33"></div></td><td><b>Antrasit</b> #2B2E33: cephe, ana koyu renk</td>
+        <td><div class="sw" style="background:#F5F0E6"></div></td><td><b>Sıcak Beyaz</b> #F5F0E6: tabela harfleri, kâğıt</td></tr>
+    <tr><td><div class="sw" style="background:#E8A33D"></div></td><td><b>Amber</b> #E8A33D: metal duvar ışığı, vurgu rengi</td>
+        <td><div class="sw" style="background:#8E2C3A"></div></td><td><b>Dut Kırmızısı</b> #8E2C3A: Trakya kırmızısı (biber, karadut)</td></tr>
+    <tr><td><div class="sw" style="background:#1F6F78"></div></td><td><b>Vitray Turkuazı</b> #1F6F78: vitray</td>
+        <td><div class="sw" style="background:#2F4B8F"></div></td><td><b>Vitray Kobaltı</b> #2F4B8F: vitray</td></tr>
+  </table>
+</section>
+
+<section>
+  <h2>Karar için sorular</h2>
+  <ul>
+    <li>✅ Papas+, Papas'a öykünmeyecek; bağımsız bir kimlik olacak.</li>
+    <li>Tabeladaki "+" (ya da tabelanın tamamı) ileride değiştirilebilir mi, yoksa logo mevcut tabelaya birebir uymak zorunda mı?</li>
+    <li>Alt yazı: "Türk Mutfağı &amp; İçecekleri" mi kalsın, yoksa hikâyeye yakın "Trakya Mutfağı" mı olsun?</li>
+  </ul>
+</section>
+
+</body>
+</html>
