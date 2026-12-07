@@ -18,5 +18,5 @@ Sadece cevap bekleyen sorular. Cevaplanan soru ilgili belgeye işlenip buradan s
 1. Pilot film için hangi yapay zekâ video/görsel araçlarını kullanacağız (Veo, Kling, Runway, Sora, Midjourney…)?
 2. Instagram'a günlük paylaşımı kim yapacak: Ata mı, biz mi?
 3. Logo yönü: Önerim **A (Rafine Tabela)** tabanı; B (vitray) gerçek kubbe fotoğrafına kadar beklemede. Uygun mu?
-4. Alan adı: `papasplus.com.tr`, `papasplusedirne.com`, `papasplus.com`? (Papas Cafe Bar `papasedirne.com.tr` kullanıyor; karışmaması için "plus" mutlaka geçmeli.)
+4. **Alan adı (Ata'yla karar aşamasında, 07.12.2026):** `papasplus.com` dolu; diğerlerinin çoğu boş, `papasplus.com.tr` dahil. Asistanın önerisi `papasplus.com.tr` (kısa, marka adıyla birebir, Türkiye'deki işletme için güven veriyor). Papas Cafe Bar `papasedirne.com.tr` kullandığı için "plus" mutlaka geçmeli.
 5. Yemek fotoğrafları için kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?

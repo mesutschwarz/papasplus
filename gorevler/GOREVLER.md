@@ -1,12 +1,13 @@
 # Görevler
 
-Sadece açık görevler. Biten görev silinir.
+Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin kaydı tutulmaz.
 
 ## 🧑‍🍳 Ata
 ### Bu hafta
 - [ ] `belgeler/ACIK-SORULAR.md` → "Ata'ya" bölümünü cevapla.
 - [ ] Google İşletme Profili'ne Mesut'u **yönetici** olarak ekle.
 - [ ] Mesut'u Instagram'a (@papasplusedirne) yönetici/ortak olarak ekle.
+- [ ] Alan adı kararını Mesut'la birlikte ver.
 - [ ] Google yorum QR kartı gelince masada kullan; memnun misafirden sözlü rica et (kurallar: `belgeler/strateji/google-isletme-profili.md`).
 - [ ] Şef Gökhan'la otur ve **her ürün için** yaz: gramaj, yan ürünler, tam içerik, alerjenler, vejetaryen/vegan, kısa hikâye. (Şablon: `belgeler/menu/menu-katalogu.md`)
 - [ ] **Vitray kubbenin** gerçek fotoğraflarını çek: akşam, ışıklar yanarken, karşıdan + cam desenine yakın çekimler.
@@ -25,14 +26,23 @@ Sadece açık görevler. Biten görev silinir.
 - [ ] Çekim için İpsala kooperatifine ziyaret ayarla.
 
 ## 🎯 Mesut
-- [ ] `belgeler/ACIK-SORULAR.md` → "Mesut'a" bölümünü cevapla (logo, alan adı).
-- [ ] Alan adını satın al → GitHub Pages'a yönlendir.
-- [ ] Google İşletme Profili yönetici erişimi gelince düzeltme listesini uygula (`belgeler/strateji/google-isletme-profili.md`).
+- [ ] Logo yönünü onayla (`belgeler/ACIK-SORULAR.md`).
+- [ ] Alan adı kararı (Ata'yla) → satın al → GitHub Pages'a yönlendir.
 - [ ] Diğer sosyal medya hesaplarını `papasplusedirne` kullanıcı adıyla aç / ayır.
 - [ ] Yemek fotoğraflarını rötuşla → `sources/media/yemek/` (acele yok).
-- [ ] Görev listesini Ata'yla paylaş.
+
+### Google İşletme Profili (yönetici erişimi gelince; ayrıntı: `belgeler/strateji/google-isletme-profili.md`)
+- [ ] Adı "papas+" → **"Papas+"** yap.
+- [ ] İki yoruma yanıt yaz (taslaklar asistandan).
+- [ ] Açıklama metnini gir (taslak asistandan).
+- [ ] Ek kategorileri ve özellikleri gir (vejetaryen seçenek, ücretsiz sokak parkı, rezervasyon…).
+- [ ] Saatleri kontrol et: Her gün 10:00-22:00, Pazar 12:00-22:00.
+- [ ] Yapay zekâ fotoğraflarını kaldır; gerçek fotoğrafları yükle (fotoğraflar hazır olunca).
+- [ ] Web sitesi adresini gir (site yayınlanınca).
+- [ ] Yeni menüyü gir (menü hazır olunca).
 
 ## 🤖 Asistan
+Mesut "başla" diyene kadar sadece kayıt.
 - [ ] Google İşletme Profili: açıklama metni, kategori/özellik listesi, iki yoruma yanıt taslakları, yorum QR kartı tasarımı.
 - [ ] Logo v0.2: Tabela tabanlı rafine sürümler → karar sonrası vektör set.
 - [ ] Web sitesi v0 iskeleti (GitHub Pages).
