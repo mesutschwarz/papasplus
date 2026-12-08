@@ -8,10 +8,15 @@ Papas+ (Edirne) için kurumsal kimlik, pazarlama, sosyal medya, web sitesi, men�
 |---|---|
 | `gorevler/GOREVLER.md` | Açık görevler: Ata, Mesut, asistan |
 | `belgeler/ACIK-SORULAR.md` | Cevap bekleyen sorular |
+| `kimlik/KURUMSAL-KIMLIK.md` | **Kurumsal kimlik kılavuzu:** logo, renkler, yazı tipleri, kullanım kuralları |
+| `kimlik/kaynak/` | Logo üretici betik (logolar kodla çizilir) |
+| `web/` | Statik web sitesi. Bu klasör değişince GitHub Pages'e otomatik yayınlanır |
+| `web/images/` | Site görselleri ve **resmî logo dosyaları** (`logo/`). Dosya adları için `web/images/README.md` |
 | `belgeler/menu/menu-katalogu.md` | Güncel menü: ürünler, içerikler, alerjenler, fiyatlar |
 | `belgeler/strateji/pazarlama-stratejisi.md` | Hedefler, içerik eksenleri, fazlı yol haritası |
 | `belgeler/strateji/turizm-belgesi.md` | Turizm belgesi için bize düşenler |
-| `belgeler/marka/` | Marka özeti, tabela analizi, logo çalışmaları, Instagram denetimi |
+| `belgeler/strateji/google-isletme-profili.md` | Google İşletme Profili ve yorum stratejisi |
+| `belgeler/marka/` | Marka özeti, tabela analizi, Instagram denetimi |
 | `belgeler/toplantilar/` | Toplantı özetleri |
 | `sources/` | Ham girdiler (Mesut / Ata). Asistan bu klasörü düzenlemez. |
 

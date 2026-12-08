@@ -14,6 +14,6 @@ Sadece cevap bekleyen sorular. Cevaplanan soru ilgili belgeye işlenip buradan s
 ## Mesut'a
 1. Pilot film için hangi yapay zekâ video/görsel araçlarını kullanacağız (Veo, Kling, Runway, Sora, Midjourney…)?
 2. Instagram'a günlük paylaşımı kim yapacak: Ata mı, biz mi?
-3. Logo yönü: Önerim **A (Rafine Tabela)** tabanı; B (vitray) gerçek kubbe fotoğrafına kadar beklemede. Uygun mu?
-4. **Alan adı (Ata'yla karar aşamasında):** `papasplus.com` dolu; `papasplus.com.tr` dahil diğerlerinin çoğu boş. Önerim `papasplus.com.tr`.
-5. Yemek fotoğrafları için kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?
+3. **Alan adı (Ata'yla karar aşamasında):** `papasplus.com` dolu; `papasplus.com.tr` dahil diğerlerinin çoğu boş. Önerim `papasplus.com.tr`. Karar çıkınca `web/CNAME` eklenecek.
+4. Yemek fotoğrafları için kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?
+5. **Web sitesinde fiyatlar görünsün mü?** Şu an basılı menüdeki fiyatlarla yayında. Fiyat değişince sitenin de elle güncellenmesi gerekir.

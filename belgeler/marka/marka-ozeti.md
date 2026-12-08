@@ -1,9 +1,9 @@
-# Marka Özeti — Papas+ (taslak v0.5)
+# Marka Özeti — Papas+ (taslak v0.6)
 
 ## Temel bilgiler
 | | |
 |---|---|
-| **İsim** | Papas+ ("Papas Plus"). Papas, Edirne'de Ender'in işlettiği pub/bar; Papas+, Ender ile Ata Taşkan'ın ortak işletmesi. Papas'a öykünmez, **bağımsız kimlik**. |
+| **İsim** | Papas+ (okunuşu: "Papas Plus"; yazıda her zaman **Papas+**). Papas, Edirne'de Ender'in işlettiği pub/bar; Papas+, Ender ile Ata Taşkan'ın ortak işletmesi. Papas'a öykünmez, **bağımsız kimlik**. |
 | **Alt yazı (resmi)** | **Türk Mutfağı & İçecekleri** (tabeladaki gibi, "&" ile). "Trakya Mutfağı" yalnızca hikâye ve slogan tarafında kullanılır. |
 | **Konum vurgusu** | **"Hızlı Tren Garı karşısı"**: Tanıtım, sosyal medya ve tasarımlarda her zaman bu ifade. |
 | **Resmi adres** | İstasyon, Açelya Sk. No: 2 D:G, 22100 Edirne Merkez/Edirne. Resmi adres istenen yerlerde (Google, web sitesi iletişim, fatura, başvurular) kullanılır. |
@@ -11,14 +11,14 @@
 | **Rezervasyon** | 0507 057 50 79, telefon ve WhatsApp |
 | **Instagram** | [@papasplusedirne](https://www.instagram.com/papasplusedirne/) |
 | **Google** | İşletme profili var (sahibi Ata); bkz. `../strateji/google-isletme-profili.md` |
-| **Web** | Henüz yok. GitHub Pages + alan adı yönlendirmesi; alan adı karar aşamasında. |
+| **Web** | Statik site hazır (`web/`), GitHub Pages'ten yayınlanacak; alan adı karar aşamasında. |
 | **Tabela** | Değişmeyecek; kimliğin sabit referansı. |
 
 ## Tek cümlede
 Edirne'de, sadece anneanne evinde yenen Trakya yemeklerinin çağdaş bir ruhla buluştuğu mutfak.
 
 ## Slogan adayları
-- **"Yöresel olmadan evrensel olunmaz."** Ata'nın kendi sözü; en güçlü aday.
+- **"Yöresel olmadan evrensel olunmaz."** Ata'nın kendi sözü; en güçlü aday. Web sitesinde ana slogan olarak kullanılıyor.
 - "Ya anneannende ya da Papas+'ta."
 - "Trakya'nın sofrası, Papas+'ın dokunuşu."
 
@@ -39,12 +39,12 @@ Sıcak · Trakya ile gururlu · esprili (şarkı çalan panik butonu!) · zanaat
 - Kısa, ritmik metinler; yöresel kelimeler serbest (ekşimik, tarhana, yağlı biber). Diğer dillerde açıklanır.
 
 ## Görsel kimlik
-- Kubbeli erken dönem logo denemesi geçersiz.
-- **Tabela değişmeyeceği için** yeni logo, tabeladaki yazının rafine edilmiş dijital hâli olacak (üstte isim, altta "TÜRK MUTFAĞI & İÇECEKLERİ", antrasit üstüne beyaz). Analiz: `tabela-analizi.md`. Yönler: `logo-calismalari.html`.
-- Vitray fikri açık ama **yalnızca kubbenin gerçek fotoğrafı üzerinden** karara bağlanacak (ikon / ikincil öğe olarak).
-- **Taslak renk paleti:** Antrasit #2B2E33 · Sıcak Beyaz #F5F0E6 · Amber #E8A33D · Dut Kırmızısı #8E2C3A · Vitray Turkuazı #1F6F78 · Vitray Kobaltı #2F4B8F.
+- **Logo kararı (2026-12-08): Yön A.** Tabeladaki yazının rafine, geometrik dijital hâli + amber "+" + alt yazı "TÜRK MUTFAĞI & İÇECEKLERİ". Logo dosyaları, renkler, yazı tipleri ve kurallar: **`../../kimlik/KURUMSAL-KIMLIK.md`**. Tabela analizi: `tabela-analizi.md`.
+- Kubbeli erken dönem logo denemesi ve yapay zekâ denemeleri geçersiz.
+- Vitray (Yön B) beklemede: kubbenin gerçek fotoğrafı gelince ikincil desen/motif olarak değerlendirilecek.
+- **Renk paleti:** Antrasit #2B2E33 · Sıcak Beyaz #F5F0E6 · Amber #E8A33D (yalnızca vurgu) · Dut Kırmızısı #8E2C3A · (beklemede: Vitray Turkuazı #1F6F78, Vitray Kobaltı #2F4B8F).
+- **Yazı tipleri:** Outfit (başlık) · Source Sans 3 (metin).
 - **Atmosfer:** Gece amber ışıltısı, vitray renkleri, seramik dokusu, Türk damga motifleri.
-- **Çıktılar:** Vektörel logo (ana, yatay, ikon), renk paleti, yazı tipleri, Instagram şablonları, menü sistemi, vitrin/kapı uygulamaları.
 
 ## Asla
 - Boş mekân görüntüsü.

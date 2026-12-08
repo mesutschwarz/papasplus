@@ -22,20 +22,30 @@ Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin
 - [ ] Misafirler: ilk lokma / gülen masalar, özellikle öğle ve akşam (izin alarak).
 - [ ] Satır Burger Ar-Ge anları (ekmek denemeleri, Keşan'dan etin gelişi).
 - [ ] **Akşam** cephe: amber duvar camdan görünürken; balballara yakın çekim.
+- [ ] Web sitesi için mekân detayları (dolu salonda): vitray kubbe, amber duvar, balballar, Karagöz tabloları, seramik tabaklar.
 
 ### Sonra (2. faz)
 - [ ] Akşam mekân fotoğraf taraması (150+ fotoğraf, iki bölge: ön taraf ve arka taraf) + kaba kat planı.
 - [ ] Çekim için İpsala kooperatifine ziyaret ayarla.
 
 ## 🎯 Mesut
-- [ ] Logo yönünü onayla (`belgeler/ACIK-SORULAR.md`).
-- [ ] Alan adı kararı (Ata'yla) → satın al → GitHub Pages'a yönlendir.
+### Web sitesi yayını
+- [ ] Repo **özel** olduğu için Pages, GitHub Pro (veya Team) ister. Alternatif: repoyu public yapmak. (Yayınlanan site her durumda herkese açıktır.)
+- [ ] Repo → Settings → Pages → **Source: GitHub Actions** seç.
+- [ ] Actions → "Web sitesini yayınla" → **Run workflow** ile ilk yayını başlat; sonrası `web/` değişince otomatik.
+- [ ] Alan adı alınınca: DNS kayıtlarını GitHub Pages'e yönlendir, asistana haber ver (`web/CNAME` + Pages ayarında Custom domain + Enforce HTTPS).
+- [ ] Fotoğraflar hazır olduğunda `web/images/` içine **belirtilen adlarla** koy (liste: `web/images/README.md`).
+
+### Diğer
+- [ ] Alan adı kararı (Ata'yla) → satın al.
+- [ ] Logo PNG çıktıları: `papasplus-ikon.svg` → 1080×1080 PNG (Instagram/Google profil). SVG'yi tarayıcı/Figma/Inkscape'te açıp dışa aktar.
 - [ ] Diğer sosyal medya hesaplarını `papasplusedirne` kullanıcı adıyla aç / ayır.
 - [ ] Yemek fotoğraflarını rötuşla → `sources/media/yemek/` (acele yok).
 - [ ] Ata'nın sesli mesaj altyazısını `sources/` klasörüne ekle (arşiv için).
 
 ### Google İşletme Profili (yönetici erişimi gelince; ayrıntı: `belgeler/strateji/google-isletme-profili.md`)
 - [ ] Adı "papas+" → **"Papas+"** yap.
+- [ ] Profil fotoğrafı = P+ ikon; logo alanı = ana logo.
 - [ ] İki yoruma yanıt yaz (taslaklar asistandan).
 - [ ] Açıklama metnini gir (taslak asistandan).
 - [ ] Ek kategorileri ve özellikleri gir (vejetaryen seçenek, ücretsiz sokak parkı, rezervasyon, WhatsApp…).
@@ -45,14 +55,14 @@ Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin
 - [ ] Yeni menüyü gir (menü hazır olunca).
 
 ## 🤖 Asistan
-Mesut "başla" diyene kadar sadece kayıt.
+- [ ] Web: Alan adı gelince `CNAME`, tam adresli paylaşım görseli (og:image) ve canonical etiketi.
+- [ ] Web: Paylaşım görseli `images/sosyal/paylasim.jpg` (1200×630) — ilk gerçek fotoğraflarla.
 - [ ] Google İşletme Profili: açıklama metni, kategori/özellik listesi, iki yoruma yanıt taslakları, yorum QR kartı tasarımı.
 - [ ] Basın kiti: Anadolu Ajansı ve diğer basın için kısa tanıtım metni + fotoğraf seti (şef bilgisi gelince).
-- [ ] Logo v0.2: Tabela tabanlı rafine sürümler → karar sonrası vektör set.
-- [ ] Web sitesi v0 iskeleti (GitHub Pages).
 - [ ] Yeni menü tasarımı (basılı + QR, 4 dil, alerjenli), katalog tamamlanınca.
 - [ ] Turizm belgesi: Dijital/pazarlama kalemlerinin üretimi (bkz. `belgeler/strateji/turizm-belgesi.md`).
 - [ ] Instagram biyografi + öne çıkanlar metinleri.
-- [ ] Yazı tipleri + Instagram şablonları.
+- [ ] Instagram şablonları (kimlik kılavuzuna göre).
 - [ ] Pilot hikâye filmi senaryosu ve çekim listesi: İpsala Mantısı.
 - [ ] İlk 2 haftalık içerik takvimi (öğle ve akşam trafiğine göre).
+- [ ] Vitray (Yön B): kubbe fotoğrafı gelince ikincil desen çalışması.
