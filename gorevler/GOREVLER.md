@@ -11,6 +11,7 @@ Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin
 - [ ] Alan adı kararını Mesut'la birlikte ver.
 - [ ] Google yorum QR kartı gelince masada kullan; memnun misafirden sözlü rica et (kurallar: `belgeler/strateji/google-isletme-profili.md`).
 - [ ] Şef Gökhan'la otur ve **her ürün için** yaz: gramaj, yan ürünler, tam içerik, alerjenler, vejetaryen/vegan, kısa hikâye. (Şablon: `belgeler/menu/menu-katalogu.md`)
+- [ ] Fiyat değişirse Mesut'a haber ver (web sitesinde fiyatlar yayında).
 - [ ] **Vitray kubbenin** gerçek fotoğraflarını çek: akşam, ışıklar yanarken, karşıdan + cam desenine yakın çekimler.
 - [ ] Turizm belgesi kitapçığı / değerlendirme formu gelince Mesut'a ilet.
 
@@ -29,10 +30,8 @@ Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin
 - [ ] Çekim için İpsala kooperatifine ziyaret ayarla.
 
 ## 🎯 Mesut
-### Web sitesi yayını
-- [ ] Repo **özel** olduğu için Pages, GitHub Pro (veya Team) ister. Alternatif: repoyu public yapmak. (Yayınlanan site her durumda herkese açıktır.)
-- [ ] Repo → Settings → Pages → **Source: GitHub Actions** seç.
-- [ ] Actions → "Web sitesini yayınla" → **Run workflow** ile ilk yayını başlat; sonrası `web/` değişince otomatik.
+### Web sitesi (yayında: https://mesutschwarz.github.io/papasplus/)
+- [ ] Repo **About** kısmı: ⚙️ → Website alanına site adresini yaz (veya "Use your GitHub Pages website" kutusunu işaretle).
 - [ ] Alan adı alınınca: DNS kayıtlarını GitHub Pages'e yönlendir, asistana haber ver (`web/CNAME` + Pages ayarında Custom domain + Enforce HTTPS).
 - [ ] Fotoğraflar hazır olduğunda `web/images/` içine **belirtilen adlarla** koy (liste: `web/images/README.md`).
 
@@ -51,7 +50,7 @@ Sadece açık görevler. Biten iş `[x]` yapılır ya da silinir; basit işlerin
 - [ ] Ek kategorileri ve özellikleri gir (vejetaryen seçenek, ücretsiz sokak parkı, rezervasyon, WhatsApp…).
 - [ ] Saatleri kontrol et: Her gün 10:00-22:00, Pazar 12:00-22:00.
 - [ ] Yapay zekâ fotoğraflarını kaldır; gerçek fotoğrafları yükle (fotoğraflar hazır olunca).
-- [ ] Web sitesi adresini gir (site yayınlanınca).
+- [ ] Web sitesi adresini gir (alan adı gelince; o zamana kadar github.io adresi de girilebilir).
 - [ ] Yeni menüyü gir (menü hazır olunca).
 
 ## 🤖 Asistan

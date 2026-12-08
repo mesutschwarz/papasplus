@@ -16,4 +16,3 @@ Sadece cevap bekleyen sorular. Cevaplanan soru ilgili belgeye işlenip buradan s
 2. Instagram'a günlük paylaşımı kim yapacak: Ata mı, biz mi?
 3. **Alan adı (Ata'yla karar aşamasında):** `papasplus.com` dolu; `papasplus.com.tr` dahil diğerlerinin çoğu boş. Önerim `papasplus.com.tr`. Karar çıkınca `web/CNAME` eklenecek.
 4. Yemek fotoğrafları için kısa bir rötuş rehberi (kırpma oranları, renk, dosya isimlendirme) yazayım mı?
-5. **Web sitesinde fiyatlar görünsün mü?** Şu an basılı menüdeki fiyatlarla yayında. Fiyat değişince sitenin de elle güncellenmesi gerekir.
