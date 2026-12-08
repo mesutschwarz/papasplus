@@ -25,4 +25,4 @@ Güneşli gün fotoğrafını `sources/tabela-mevcut.jpg` olarak da kaydedelim (
 - **A-board / ayaklı pano:** Günün Çorbası, yeni ürünler (Satır Burger).
 - **Bayrak tabela / dik tabela (ileride):** Sokağın iki yönünden görünürlük için küçük, ikon odaklı.
 
-Logo yönleri için bkz. `logo-calismalari.html`.
+**Sonuç (08.12.2026):** Yön A seçildi. Logo ve kullanım kuralları için bkz. [`kimlik/KURUMSAL-KIMLIK.md`](../../kimlik/KURUMSAL-KIMLIK.md).
