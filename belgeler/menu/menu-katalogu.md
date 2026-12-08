@@ -1,4 +1,4 @@
-# Menü Kataloğu (v0.5)
+# Menü Kataloğu (v0.6)
 
 Yeni menünün (basılı, QR, web) tek kaynağı. Esas: Ata'nın anlatımı. Eski menüler kullanılmayacak; her şey baştan yapılacak.
 Fiyatlar Türk lirası (06.12.2026). Alerjenler Şef Gökhan ile teyit edilecek. ❓ = eksik bilgi · 🔜 = yakında
@@ -12,9 +12,9 @@ Fiyatlar Türk lirası (06.12.2026). Alerjenler Şef Gökhan ile teyit edilecek.
 | **Ördekli İpsala Mantı** ⭐ | Üstüne bol tereyağında pişmiş ördek serpilir. | Glüten, Süt | 450 TL |
 | **Tavuklu İpsala Mantı** | Üstüne bol tereyağında pişmiş tavuk serpilir. | Glüten, Süt | 350 TL |
 | **Sebzeli İpsala Mantı** | Kabak, çarliston biber, kırmızı biber, ıspanak, mantar; hafif soya sosu ve tereyağı. Çok doyurucu. **Vejetaryen, vegan değil** (tereyağı). | Glüten, Süt, Soya | 400 TL |
-| **Satır Burger** | Keşan satır eti, ev yapımı ekmek (Ar-Ge'de), patlıcanlı sos, soğan, domates, fesleğenli sos; yanında bandırmalık soslarla köy cipsi. Öğrenci odaklı. | ❓ | 🔜 |
+| **Satır Burger** | Keşan satır eti, ev yapımı ekmek, patlıcanlı sos, soğan, domates, fesleğenli sos; yanında bandırmalık soslarla köy cipsi. Öğrenci odaklı. Çalışmalar sürüyor. | ❓ | 🔜 |
 
-**İpsala Mantısı hikâyesi:** Trakya'nın pirinçli (etsiz) mantısı; haşlama değil, fırında pişer, hafif suludur. **İpsala Kadın Kooperatifi** elde açar; geri kalan tüm işlemler Papas+ mutfağında. Az naneli süzme yoğurt yatağında servis edilir. Normalde sadece anneanne/babaanne evinde yenir; dışarıda yiyecek yer yoktur.
+**İpsala Mantısı hikâyesi:** Trakya'nın pirinçli (etsiz) mantısı (Kandilli mantının küçük boyutlusu); haşlama değil, fırında pişer, hafif suludur. **İpsala Kadın Kooperatifi** elde açar; geri kalan tüm işlemler Papas+ mutfağında. Az naneli süzme yoğurt yatağında servis edilir. Normalde sadece anneanne/babaanne evinde yenir; Edirne'de bu mantıyı **sadece Papas+** yapıyor.
 
 ## Atıştırmalıklar
 | Ürün | Açıklama | Alerjen | Fiyat |
@@ -23,7 +23,9 @@ Fiyatlar Türk lirası (06.12.2026). Alerjenler Şef Gökhan ile teyit edilecek.
 | **Üç Renkli Trakya Piyazı** | Marş fasulyesi, Meksika fasulyesi ve Trakya şeker fasulyesi; garnitürler ve Antalya piyazını andıran tahinli sos. | Susam | 180 TL |
 | **Köy Cipsi** | İnce halka kesilmiş çıtır patates; üstüne maydanozlu-limonlu-sarımsaklı sos ve rendelenmiş eski kaşar. | Süt | 180 TL |
 | **Kar Taneli Çoban Salata** | Klasik çoban salata; üstünde kar taneleri gibi yağlı, kaymaklı köy ekşimiği. | Süt | 180 TL |
-| **Yeşil Cacık** | Süzme yoğurtla yapılan, doğal ürünlerle (❓) yeşil renge çevrilmiş cacık; klasiğin yeşil hâli. | Süt | 180 TL |
+| **Yeşil Cacık** | Süzme yoğurtla yapılan, yeşil renkli cacık; klasiğin yeşil hâli. Renk **gıda boyasıyla** veriliyor; tanıtımda "doğal renk" denmez. | Süt (+ boyanın E kodu ❓) | 180 TL |
+| **İlaçlı Domates** | Yarı salata, yarı yemek eşlikçisi; Trakya'nın kışlık hazırlığı. Sonbaharda Papas+ ekibinin ve annelerin elinden. | ❓ | ❓ 🔜 bu hafta |
+| **Katık** | Yoğurt ve sütten oluşan, içinde biber olan meze. | Süt | 🔜 ileride |
 
 ## Tatlılar
 | Ürün | Açıklama | Alerjen | Fiyat |
@@ -50,5 +52,7 @@ Ruhsat gelene kadar hiçbir menüde yer almaz. Ruhsatla birlikte Halikarnas ve K
 - **Gin & tonikler (3):** Satsuma, Papatya Kişniş, Aronya
 
 ## Eksik bilgiler (Ata + Şef Gökhan)
-- Yeşil Cacık'ı yeşillendiren malzeme.
+- İlaçlı Domates: içerik, porsiyon, fiyat.
+- Katık: içerik, fiyat, menüye giriş zamanı.
+- Yeşil Cacık: kullanılan gıda boyası (E kodu); menüde belirtilmesi gerekebilir.
 - Her ürün için gramaj/porsiyon, 14 AB alerjeninin teyidi, tedarikçi/üretici.
