@@ -1,0 +1,44 @@
+# Papas+ web sitesini GitHub Pages'e yayınlar.
+# Yalnızca web/ klasörü (veya bu dosya) değiştiğinde çalışır.
+# Elle çalıştırmak için: Actions → "Web sitesini yayınla" → Run workflow
+
+name: Web sitesini yayınla
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "web/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.dagit.outputs.page_url }}
+    steps:
+      - name: Repoyu al
+        uses: actions/checkout@v4
+
+      - name: Pages ayarları
+        uses: actions/configure-pages@v5
+
+      - name: web/ klasörünü paketle
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: web
+
+      - name: Yayınla
+        id: dagit
+        uses: actions/deploy-pages@v4
