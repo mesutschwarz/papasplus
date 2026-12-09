@@ -2,7 +2,7 @@
 
 Papas+ (Edirne) için kurumsal kimlik, pazarlama, sosyal medya, web sitesi, menü ve turizm belgesi çalışmalarının tek merkezi.
 
-🌐 **Web sitesi:** https://mesutschwarz.github.io/papasplus/ (alan adı kararı çıkınca taşınacak)
+🌐 **Web sitesi:** https://papasplus.com.tr/
 
 **Çalışma dili Türkçedir.** İngilizce, Bulgarca ve Yunanca yalnızca son ürünlere (menü, web sitesi vb.) sonradan eklenir.
 
