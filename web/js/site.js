@@ -39,3 +39,58 @@ if (ac && gezinti) {
 document.querySelectorAll("[data-yil]").forEach(function (el) {
   el.textContent = new Date().getFullYear();
 });
+
+// 5) Üst şerit: kaydırınca gölge, okuma ilerlemesi, aktif bölüm
+var ust = document.querySelector(".ust");
+var baglar = gezinti ? gezinti.querySelectorAll('a[href^="#"]') : [];
+function kaydir() {
+  var max = document.documentElement.scrollHeight - window.innerHeight;
+  if (ust) {
+    ust.classList.toggle("kaydi", window.scrollY > 10);
+    ust.style.setProperty("--ilerleme", max > 0 ? Math.min(window.scrollY / max, 1) : 0);
+  }
+}
+window.addEventListener("scroll", kaydir, { passive: true });
+kaydir();
+
+if ("IntersectionObserver" in window) {
+  var bolumler = [];
+  baglar.forEach(function (a) {
+    var b = document.querySelector(a.getAttribute("href"));
+    if (b) bolumler.push({ el: b, a: a });
+  });
+  var casus = new IntersectionObserver(function (kayitlar) {
+    kayitlar.forEach(function (k) {
+      if (!k.isIntersecting) return;
+      baglar.forEach(function (a) { a.classList.remove("etkin"); });
+      bolumler.forEach(function (b) { if (b.el === k.target) b.a.classList.add("etkin"); });
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  bolumler.forEach(function (b) { casus.observe(b.el); });
+}
+
+// 6) Kaydırınca beliren öğeler
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  var gozcu = new IntersectionObserver(function (kayitlar) {
+    kayitlar.forEach(function (k) {
+      if (k.isIntersecting) {
+        k.target.classList.add("gorundu");
+        gozcu.unobserve(k.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+
+  function belirt(liste, adim) {
+    liste.forEach(function (el, i) {
+      el.classList.add("belirt");
+      el.style.setProperty("--gecikme", Math.min(i, 5) * adim + "s");
+      gozcu.observe(el);
+    });
+  }
+  document.querySelectorAll(".bolum").forEach(function (b) {
+    belirt(b.querySelectorAll(":scope > .kap > .ust-baslik, :scope > .kap > h2, :scope > .kap > .iki-sutun > div"), 0.1);
+    b.querySelectorAll(".kartlar, .menu-izgara").forEach(function (grup) {
+      belirt(grup.querySelectorAll(":scope > .kart, :scope > .menu-grup"), 0.12);
+    });
+  });
+}
