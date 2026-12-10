@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <defs>
+    <radialGradient id="isik" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#E8A33D" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#E8A33D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tabak" cx="40%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#FBF8F2"/>
+      <stop offset="1" stop-color="#E2DACB"/>
+    </radialGradient>
+    <radialGradient id="yogurt" cx="45%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#FFFEFB"/>
+      <stop offset="1" stop-color="#F1EADB"/>
+    </radialGradient>
+    <linearGradient id="manti" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9B261"/>
+      <stop offset="1" stop-color="#C98A35"/>
+    </linearGradient>
+    <filter id="golge" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000" flood-opacity=".35"/>
+    </filter>
+    <g id="m">
+      <path d="M-24 -10 Q-24 -26 -8 -26 H8 Q24 -26 24 -10 V10 Q24 26 8 26 H-8 Q-24 26 -24 10Z" fill="url(#manti)" stroke="#A66B1E" stroke-width="2"/>
+      <path d="M-14 -4 L0 -16 L14 -4 M-14 6 L0 -6 L14 6" stroke="#FBE3B2" stroke-opacity=".7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </defs>
+
+  <!-- sıcak ışık -->
+  <circle cx="300" cy="310" r="290" fill="url(#isik)"/>
+
+  <!-- vitray halka -->
+  <g transform="translate(300 310)">
+    <circle r="268" stroke="#E8A33D" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="2 9" stroke-linecap="round"/>
+    <g stroke-width="0">
+      <path d="M0 -252 A252 252 0 0 1 178 -178 L148 -148 A210 210 0 0 0 0 -210Z" fill="#E8A33D" fill-opacity=".85"/>
+      <path d="M178 -178 A252 252 0 0 1 252 0 L210 0 A210 210 0 0 0 148 -148Z" fill="#8E2C3A" fill-opacity=".9"/>
+      <path d="M252 0 A252 252 0 0 1 178 178 L148 148 A210 210 0 0 0 210 0Z" fill="#E8A33D" fill-opacity=".55"/>
+      <path d="M178 178 A252 252 0 0 1 0 252 L0 210 A210 210 0 0 0 148 148Z" fill="#8E2C3A" fill-opacity=".7"/>
+      <path d="M0 252 A252 252 0 0 1 -178 178 L-148 148 A210 210 0 0 0 0 210Z" fill="#E8A33D" fill-opacity=".85"/>
+      <path d="M-178 178 A252 252 0 0 1 -252 0 L-210 0 A210 210 0 0 0 -148 148Z" fill="#8E2C3A" fill-opacity=".9"/>
+      <path d="M-252 0 A252 252 0 0 1 -178 -178 L-148 -148 A210 210 0 0 0 -210 0Z" fill="#E8A33D" fill-opacity=".55"/>
+      <path d="M-178 -178 A252 252 0 0 1 0 -252 L0 -210 A210 210 0 0 0 -148 -148Z" fill="#8E2C3A" fill-opacity=".7"/>
+    </g>
+  </g>
+
+  <!-- tabak -->
+  <g filter="url(#golge)">
+    <circle cx="300" cy="310" r="196" fill="url(#tabak)"/>
+  </g>
+  <circle cx="300" cy="310" r="196" stroke="#fff" stroke-opacity=".7" stroke-width="2"/>
+  <circle cx="300" cy="310" r="160" fill="#EFE7D6"/>
+  <circle cx="300" cy="310" r="160" stroke="#D8CDB6" stroke-width="2"/>
+  <circle cx="300" cy="310" r="176" stroke="#C9862A" stroke-opacity=".5" stroke-width="2"/>
+
+  <!-- yoğurt yatağı -->
+  <path d="M300 195 C372 190 430 240 428 310 C426 385 370 432 298 428 C226 425 175 378 174 308 C173 240 228 198 300 195Z" fill="url(#yogurt)"/>
+
+  <!-- İpsala mantıları -->
+  <use href="#m" transform="translate(300 262) rotate(8)"/>
+  <use href="#m" transform="translate(358 292) rotate(-18)"/>
+  <use href="#m" transform="translate(246 292) rotate(20)"/>
+  <use href="#m" transform="translate(328 350) rotate(12)"/>
+  <use href="#m" transform="translate(268 352) rotate(-10)"/>
+  <use href="#m" transform="translate(300 308) rotate(-4) scale(1.08)"/>
+
+  <!-- tereyağı ve nane -->
+  <path d="M215 330 q28 -14 52 6 M335 238 q26 -10 48 8 M300 392 q20 8 44 -4" stroke="#B8401F" stroke-width="5" stroke-linecap="round" opacity=".85"/>
+  <g fill="#5E8C4A" opacity=".9">
+    <circle cx="282" cy="288" r="3"/><circle cx="326" cy="320" r="3"/>
+    <circle cx="344" cy="264" r="2.5"/><circle cx="256" cy="330" r="2.5"/>
+    <circle cx="312" cy="376" r="3"/><circle cx="238" cy="262" r="2.5"/>
+  </g>
+
+  <!-- buhar -->
+  <g stroke="#F5F0E6" stroke-opacity=".55" stroke-width="4" stroke-linecap="round">
+    <path d="M262 150 C246 128 278 112 262 88 C252 74 258 62 266 54"/>
+    <path d="M300 140 C284 116 316 98 300 72"/>
+    <path d="M338 150 C322 128 354 112 338 88 C330 76 334 66 342 58"/>
+  </g>
+
+  <!-- artı işareti -->
+  <path d="M498 118 v36 M480 136 h36" stroke="#E8A33D" stroke-width="7" stroke-linecap="round"/>
+  <path d="M96 470 v22 M85 481 h22" stroke="#E8A33D" stroke-opacity=".7" stroke-width="5" stroke-linecap="round"/>
+</svg>

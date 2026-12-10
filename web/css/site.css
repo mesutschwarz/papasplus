@@ -117,12 +117,36 @@ p { margin: 0 0 1em; }
   object-fit: cover; opacity: 0; transition: opacity .6s;
 }
 .kapak.fotolu .kapak-foto { opacity: .45; }
-.kapak-ic { position: relative; }
+.kapak::before, .kapak::after {
+  content: ""; position: absolute; border-radius: 50%; pointer-events: none;
+  filter: blur(60px); will-change: transform;
+}
+.kapak::before {
+  width: 46vw; height: 46vw; max-width: 620px; max-height: 620px; right: 4%; top: -18%;
+  background: rgba(232, 163, 61, .20);
+  animation: suzul-a 14s ease-in-out infinite alternate;
+}
+.kapak::after {
+  width: 38vw; height: 38vw; max-width: 520px; max-height: 520px; left: -8%; bottom: -25%;
+  background: rgba(142, 44, 58, .28);
+  animation: suzul-b 17s ease-in-out infinite alternate;
+}
+@keyframes suzul-a { from { transform: translate(0, 0) scale(1); } to { transform: translate(-60px, 50px) scale(1.15); } }
+@keyframes suzul-b { from { transform: translate(0, 0) scale(1.1); } to { transform: translate(70px, -40px) scale(.95); } }
+.kapak-ic { position: relative; z-index: 1; }
 .kapak-ic > * { animation: yuksel .9s cubic-bezier(.2, .7, .2, 1) both; }
 .kapak-ic > :nth-child(2) { animation-delay: .1s; }
 .kapak-ic > :nth-child(3) { animation-delay: .2s; }
 .kapak-ic > :nth-child(4) { animation-delay: .3s; }
 .kapak-ic > :nth-child(5) { animation-delay: .4s; }
+.kapak-ic > .kapak-gorsel {
+  position: absolute; right: -10px; top: 50%;
+  width: clamp(300px, 38vw, 460px); height: auto; margin-top: calc(clamp(300px, 38vw, 460px) / -2);
+  animation: yuksel .9s .3s cubic-bezier(.2, .7, .2, 1) both, yuzme 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+@keyframes yuzme { from { translate: 0 -6px; } to { translate: 0 8px; } }
+@media (max-width: 1000px) { .kapak-ic > .kapak-gorsel { display: none; } }
 @keyframes yuksel { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
 @keyframes isik { from { background-position: 0% 0%, 100% 100%, 0 0; } to { background-position: 100% 40%, 0% 60%, 0 0; } }
 .kapak-metin { font-size: 1.25rem; max-width: 34em; color: rgba(245, 240, 230, .85); }
