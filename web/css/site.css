@@ -124,7 +124,7 @@ p { margin: 0 0 1em; }
 
 /* Fotoğraf yuvaları: dosya yoksa marka zemini görünür */
 .foto {
-  margin: 0; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 14px;
+  margin: 0; overflow: hidden; border-radius: 14px;
   background: var(--antrasit);
 }
 .foto img { width: 100%; height: 100%; object-fit: cover; }
