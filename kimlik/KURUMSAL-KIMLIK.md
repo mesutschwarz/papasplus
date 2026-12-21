@@ -20,11 +20,11 @@ Tüm dosyalar `web/images/logo/` klasöründedir (**tek kaynak**). Başka yerde 
 
 | Dosya | Kullanım |
 |---|---|
-| [`papasplus-logo.svg`](../web/images/logo/papasplus-logo.svg) | Ana logo: açık zeminde (Sıcak Beyaz / beyaz) |
-| [`papasplus-logo-negatif.svg`](../web/images/logo/papasplus-logo-negatif.svg) | Koyu zeminde (Antrasit, fotoğraf üstü) |
-| [`papasplus-logo-siyah.svg`](../web/images/logo/papasplus-logo-siyah.svg) | Tek renk baskı: fiş, kaşe, faks, lazer kazıma |
-| [`papasplus-logo-beyaz.svg`](../web/images/logo/papasplus-logo-beyaz.svg) | Tek renk ters baskı: cam folyo, koyu ambalaj |
-| [`papasplus-yazi.svg`](../web/images/logo/papasplus-yazi.svg) | Alt yazısız, küçük alanlar için (açık zemin) |
+| ![`papasplus-logo.svg`](../web/images/logo/papasplus-logo.svg) | Ana logo: açık zeminde (Sıcak Beyaz / beyaz) |
+| ![`papasplus-logo-negatif.svg`](../web/images/logo/papasplus-logo-negatif.svg) | Koyu zeminde (Antrasit, fotoğraf üstü) |
+| ![`papasplus-logo-siyah.svg`](../web/images/logo/papasplus-logo-siyah.svg) | Tek renk baskı: fiş, kaşe, faks, lazer kazıma |
+| ![`papasplus-logo-beyaz.svg`](../web/images/logo/papasplus-logo-beyaz.svg) | Tek renk ters baskı: cam folyo, koyu ambalaj |
+| ![`papasplus-yazi.svg`](../web/images/logo/papasplus-yazi.svg) | Alt yazısız, küçük alanlar için (açık zemin) |
 | [`papasplus-yazi-negatif.svg`](../web/images/logo/papasplus-yazi-negatif.svg) | Alt yazısız, koyu zemin (web üst şeridi) |
 | [`papasplus-ikon.svg`](../web/images/logo/papasplus-ikon.svg) | **P+ ikon, yuvarlak:** Instagram/Google profil fotoğrafı, favicon |
 | [`papasplus-ikon-kare.svg`](../web/images/logo/papasplus-ikon-kare.svg) | P+ ikon, kare: uygulama, WhatsApp Business, sticker |
